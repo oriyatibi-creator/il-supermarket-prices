@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+  <ChainId>7290058140886</ChainId>
+  <SubChainId>1</SubChainId>
+  <StoreId>001</StoreId>
+  <Items>
+    <Item>
+      <PriceUpdateDate>2026-01-01 06:00:00</PriceUpdateDate>
+      <ItemCode>7290000000001</ItemCode>
+      <ItemType>1</ItemType>
+      <ItemName>חלב תנובה 3% 1 ליטר</ItemName>
+      <ManufacturerName>תנובה</ManufacturerName>
+      <ManufactureCountry>IL</ManufactureCountry>
+      <UnitQty>ליטר</UnitQty>
+      <Quantity>1.00</Quantity>
+      <bIsWeighted>0</bIsWeighted>
+      <UnitOfMeasure>3</UnitOfMeasure>
+      <QtyInPackage>1</QtyInPackage>
+      <ItemPrice>7.90</ItemPrice>
+      <UnitOfMeasurePrice>7.90</UnitOfMeasurePrice>
+    </Item>
+    <Item>
+      <PriceUpdateDate>2026-01-01 06:00:00</PriceUpdateDate>
+      <ItemCode>7290000000002</ItemCode>
+      <ItemType>1</ItemType>
+      <ItemName>עגבניות חממה</ItemName>
+      <ManufacturerName></ManufacturerName>
+      <ManufactureCountry>IL</ManufactureCountry>
+      <UnitQty>ק"ג</UnitQty>
+      <Quantity>1.00</Quantity>
+      <bIsWeighted>1</bIsWeighted>
+      <UnitOfMeasure>2</UnitOfMeasure>
+      <QtyInPackage>1</QtyInPackage>
+      <ItemPrice>9.90</ItemPrice>
+      <UnitOfMeasurePrice>9.90</UnitOfMeasurePrice>
+    </Item>
+  </Items>
+</Root>
